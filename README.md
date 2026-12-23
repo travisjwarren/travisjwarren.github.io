@@ -23,7 +23,7 @@ The site is plain [Jekyll](https://jekyllrb.com) published by GitHub Pages. Ther
 
 - **Change a project or add one:** edit `_data/projects.yml`. Each entry takes `name`, `summary`, `links`, `body`, `built`, `stack` and `stats`, plus an optional `logo` (a path under `images/`, shown as a rounded square beside the project name; a square image at least 160px wide keeps it sharp). An odd number of stats is fine, because the last one spans the full row.
 - **Change the role line or profile links:** edit `role`, `github_username` or `linkedin_username` in `_config.yml`. Leave `linkedin_username` empty to hide the LinkedIn link.
-- **Stat sheet figures** are a snapshot counted from each project's repository in October 2026. Update them by hand when they drift.
+- **Stat sheet figures** are a snapshot counted from each project's repository and live site in December 2026. Update them by hand when they drift.
 
 ## Running it locally
 
