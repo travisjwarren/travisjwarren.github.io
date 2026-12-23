@@ -34,8 +34,8 @@
   logo: /images/power-rankings-logo.jpg
   summary: Power rankings for basketball, from school competitions to the NBL, with a ranking kept for every round.
   links:
-    - label: power-rankings-zeta.vercel.app
-      url: https://power-rankings-zeta.vercel.app
+    - label: www.power-rankings.app
+      url: https://www.power-rankings.app
     - label: "@basketball_power_rankings on Instagram"
       url: https://www.instagram.com/basketball_power_rankings/
   body: >
